@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenCVtest.vcxproj" Id="0cdad7ca-9037-4e3f-8bc5-d558bcf06aeb" />
+</Solution>
